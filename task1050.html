@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", system-ui, sans-serif;
+    }
+
+    body {
+      background: #f5f6fa;
+    }
+
+    .allstr {
+      max-width: 760px;
+      margin: 60px auto;
+    }
+
+    .comm {
+      background: #fff;
+      border-radius: 10px;
+      padding: 18px;
+      display: flex;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    .number {
+      background: #f5f6fa;
+      border-radius: 10px;
+      padding: 10px;
+      width: 40px;
+      text-align: center;
+      color: #5357b6;
+      font-weight: 600;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .number button {
+      border: none;
+      background: none;
+      color: #c5c6ef;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .admin {
+      flex: 1;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .header img {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+    }
+
+    .header strong {
+      font-size: 14px;
+    }
+
+    .time {
+      font-size: 13px;
+      color: #67727e;
+    }
+
+    .reply {
+      margin-left: auto;
+      border: none;
+      background: none;
+      color: #5357b6;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .actions {
+      margin-left: auto;
+      display: flex;
+      gap: 12px;
+    }
+
+    .delete {
+      border: none;
+      background: none;
+      color: #ed6368;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .edit {
+      border: none;
+      background: none;
+      color: #5357b6;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    p {
+      margin-top: 10px;
+      color: #67727e;
+      line-height: 1.5;
+    }
+
+    .replies {
+      margin-left: 40px;
+      padding-left: 40px;
+      border-left: 2px solid #e9ebf0;
+    }
+
+    .you {
+      background: #5357b6;
+      color: white;
+      font-size: 12px;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .mention {
+      color: #5357b6;
+      font-weight: 600;
+    }
+
+    .add-comment {
+      background: #fff;
+      border-radius: 10px;
+      padding: 18px;
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .add-comment img {
+      width: 40px;
+      border-radius: 50%;
+    }
+
+    .add-comment input {
+      flex: 1;
+      padding: 14px;
+      border-radius: 8px;
+      border: 1px solid #e9ebf0;
+    }
+
+    .add-comment button {
+      background: #5357b6;
+      color: white;
+      border: none;
+      padding: 14px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="allstr">
+
+  <div class="comm">
+    <div class="number">
+      <button class="plus">+</button>
+      <span class="count">12</span>
+      <button class="minus">-</button>
+    </div>
+
+    <div class="admin">
+      <div class="header">
+        <img src="https://i.pravatar.cc/40?img=5">
+        <strong>amyrobson</strong>
+        <span class="time">1 month ago</span>
+        <button class="reply">↩ Reply</button>
+      </div>
+       <p>Impressive! Though it seems the drag feature could be improved.But overall it<br> looks incredible. You've nailed the design and the responsiveness at various<br> breakpoints works really well.</p>
+    </div>
+  </div>
+
+  <div class="comm">
+    <div class="number">
+      <button class="plus">+</button>
+      <span class="count">5</span>
+      <button class="minus">-</button>
+    </div>
+
+    <div class="admin">
+      <div class="header">
+        <img src="https://i.pravatar.cc/40?img=12">
+        <strong>maxblagun</strong>
+        <span class="time">2 weeks ago</span>
+        <button class="reply">↩ Reply</button>
+      </div>
+      <p>Woah, your project looks awesome! How long have you been coding for? I'm still<br> new, but think I want to dive into React as well soon.Perhaps you can give me an<br> insight on where I can learn React? Thanks!</p>
+    </div>
+  </div>
+
+
+  <div class="replies">
+
+    <div class="comm">
+      <div class="number">
+        <button class="plus">+</button>
+        <span class="count">4</span>
+        <button class="minus">-</button>
+      </div>
+
+      <div class="admin">
+        <div class="header">
+          <img src="https://i.pravatar.cc/40?img=22">
+          <strong>ramsesmiron</strong>
+          <span class="time">1 week ago</span>
+          <button class="reply">↩ Reply</button>
+        </div>
+        <p><span class="mention">@maxblagun</span>If you're still new, I'd recommend focusing on the<br> fundamentals of HTML, CSS, and JS before considering React. It's very<br> tempting to jump ahead but lay a solid foundation first.</p>
+      </div>
+    </div>
+
+    <div class="comm">
+      <div class="number">
+        <button class="plus">+</button>
+        <span class="count">2</span>
+        <button class="minus">-</button>
+      </div>
+
+      <div class="admin">
+        <div class="header">
+          <img src="https://i.pravatar.cc/40?img=32">
+          <strong>juliusomo</strong>
+          <span class="you">you</span>
+          <span class="time">2 days ago</span>
+
+          <div class="actions">
+            <button class="delete">🗑 Delete</button>
+            <button class="edit">✏ Edit</button>
+          </div>
+        </div>
+         <p><span class="mention">@ramsesmiron</span>I couldn't agree more with this. Everything moves so<br> fast and it always seems like everyone knows the newest library/<br>framework. But the fundamentals are what stay constant.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="add-comment">
+    <img src="https://i.pravatar.cc/40?img=32">
+    <input type="text" placeholder="Add a comment...">
+    <button>SEND</button>
+  </div>
+
+</div>
+
+<script>
+  document.querySelectorAll(".number").forEach(block => {
+    const plus = block.querySelector(".plus");
+    const minus = block.querySelector(".minus");
+    const countEl = block.querySelector(".count");
+
+    let count = Number(countEl.textContent);
+
+    plus.onclick = () => {
+      count++;
+      countEl.textContent = count;
+    };
+
+    minus.onclick = () => {
+      if (count > 0) {
+        count--;
+        countEl.textContent = count;
+      }
+    };
+  });
+</script>
+
+</body>
+</html>
+
+
+
+
+
